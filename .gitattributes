@@ -1,0 +1,5 @@
+*.webp binary
+*.png binary
+*.gif binary
+*.json text eol=lf
+*.md text eol=lf
