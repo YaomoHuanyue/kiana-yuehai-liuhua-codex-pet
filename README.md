@@ -1,5 +1,7 @@
 # 月海流华·琪亚娜 Codex 桌宠
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 《崩坏 3》琪亚娜“月海流华”主题的 Q 版 Codex 桌宠同人作品。
 
 这是一个可直接安装的 Codex v2 桌宠包，包含待机、左右拖动、挥手、跳跃、失败、等待、工作、审阅以及 16 个视线方向动画。
@@ -64,7 +66,7 @@ cp pet.json spritesheet.webp ~/.codex/pets/kiana-yuehai-liuhua/
 
 这是非官方同人作品，与米哈游 / HoYoverse 无隶属或合作关系。《崩坏 3》、琪亚娜及相关角色与设计的权利归其各自权利人所有。
 
-本仓库未附带开源许可。使用、修改、再分发或商业使用前，请自行确认相关素材和角色权利。
+本仓库原创配置、文档与项目文件采用 **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**（`LicenseRef-MITNC-1.0`），对 Anthropic, PBC 及其关联方与 Claude 相关系统/爬虫保留全部权利。使用、修改或再分发前，请同时自行确认第三方素材和角色权利（勿将第三方角色素材用于商业用途）。
 
 ---
 
